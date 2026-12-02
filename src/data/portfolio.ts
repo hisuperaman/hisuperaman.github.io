@@ -70,7 +70,7 @@ export const portfolio: Portfolio = {
             school: 'Jawaharlal Nehru Government Engineering College (HPTU)',
             degree: 'B.Tech in Computer Science and Engineering',
             date: 'Aug 2024 — Present',
-            detail: 'Specializing in Artificial Intelligence and Machine Learning. Current CGPA: 7.63.',
+            detail: 'Specializing in Artificial Intelligence and Machine Learning. Current CGPA: 7.8.',
             image: '/images/schools/jngec.png',
             href: 'https://www.jngec.ac.in/'
         },
