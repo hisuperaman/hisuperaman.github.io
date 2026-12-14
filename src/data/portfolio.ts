@@ -99,6 +99,14 @@ export const portfolio: Portfolio = {
     ],
     projects: [
         {
+            name: 'Elsewhere',
+            description: 'Anonymous one-to-one text chat with strangers, matched by the game, show or anime you love, or by location. No sign-up, no names, nothing stored. Matching and message relay run over WebSockets on a Cloudflare Durable Object.',
+            date: '2026',
+            tags: ['React', 'TypeScript', 'Tailwind', 'Cloudflare Workers', 'WebSockets'],
+            website: 'https://elsewhere.hisuperaman.me/',
+            image: '/images/projects/elsewhere.png',
+        },
+        {
             name: 'My Friend Bullet',
             description: 'A bullet-time stickman shooter: slow down time, dodge bullets and land headshots. Plays in the browser with a verified leaderboard, and offline on Android.',
             date: '2026',
